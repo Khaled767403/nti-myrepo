@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: nti
+  name: nti
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nti
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: nti
+    spec:
+      containers:
+      - image: nginx
+        name: nginx
+        resources: {}
+status: {}
